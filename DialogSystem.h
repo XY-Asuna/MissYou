@@ -1,0 +1,4 @@
+#ifndef DIALOGSYSTEM_H
+#define DIALOGSYSTEM_H
+
+#endif // DIALOGSYSTEM_H
